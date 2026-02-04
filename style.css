@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle, #ffd6e8, #ff9acb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* love letter card */
+.letter {
+  background: #fff0f6;
+  padding: 40px;
+  max-width: 420px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(255, 105, 180, 0.4);
+  animation: fadeIn 0.8s ease;
+}
+
+h1 {
+  color: #ff4d88;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin: 20px 0;
+  color: #d6336c;
+}
+
+.message {
+  font-size: 1.05rem;
+  color: #6b2a3e;
+  line-height: 1.6;
+}
+
+/* buttons */
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.yes-btn {
+  padding: 12px 26px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #ff4d6d, #ff85a1);
+  box-shadow: 0 8px 20px rgba(255, 77, 109, 0.5);
+  animation: heartbeat 2s infinite;
+  transition: transform 0.2s;
+}
+
+.yes-btn.alt {
+  background: linear-gradient(135deg, #ff6fb1, #ff9ecd);
+}
+
+.yes-btn:hover {
+  transform: scale(1.15);
+}
+
+/* cat gif */
+.cat {
+  width: 250px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+/* hearts background */
+.hearts::before,
+.hearts::after {
+  content: "💗 💕 💖 💘 💞";
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  animation: float 12s linear infinite;
+  font-size: 2rem;
+  opacity: 0.4;
+}
+
+.hearts::after {
+  top: 60%;
+  animation-duration: 18s;
+}
+
+/* animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-100vh);
+  }
+}
+
+.hidden {
+  display: none;
+}
